@@ -6,7 +6,9 @@ import 'katex/dist/katex.min.css';
 import { Highlight, themes } from 'prism-react-renderer';
 import './App.css';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_URL = (
+  import.meta.env.VITE_API_URL || 'https://maya-x6mt.onrender.com'
+).replace(/\/+$/, '');
 const STORAGE_KEY = 'maya_sessions_v1';
 const MOBILE_BREAKPOINT = 820;
 
