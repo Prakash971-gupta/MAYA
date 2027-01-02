@@ -2,7 +2,7 @@ import os
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from backend.brain import ask_maya, analyze_image
+from brain import ask_maya, analyze_image
 
 app = FastAPI(title="MAYA AI Agent API")
 
